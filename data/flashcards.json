@@ -1,0 +1,37 @@
+[
+    {
+        "id": 1,
+        "topic": "Should remote work be permanent for most jobs?",
+        "category": "Work & Technology",
+        "difficulty": "medium",
+        "context": "Post-pandemic workplace policies and productivity debates"
+    },
+    {
+        "id": 2,
+        "topic": "Is social media doing more harm than good to society?",
+        "category": "Technology & Society",
+        "difficulty": "medium",
+        "context": "Mental health, misinformation, and social connection concerns"
+    },
+    {
+        "id": 3,
+        "topic": "Should college education be free for everyone?",
+        "category": "Education & Policy",
+        "difficulty": "hard",
+        "context": "Student debt crisis and educational equity discussions"
+    },
+    {
+        "id": 4,
+        "topic": "Is artificial intelligence a threat to human employment?",
+        "category": "Technology & Economics",
+        "difficulty": "hard",
+        "context": "Automation trends and job displacement concerns"
+    },
+    {
+        "id": 5,
+        "topic": "Should cities ban cars from downtown areas?",
+        "category": "Environment & Urban Planning",
+        "difficulty": "medium",
+        "context": "Climate change and urban livability initiatives"
+    }
+]

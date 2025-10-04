@@ -1,0 +1,9 @@
+openai
+anthropic
+google-generativeai
+streamlit
+pyaudio
+sounddevice
+soundfile
+torch
+openai-whisper
